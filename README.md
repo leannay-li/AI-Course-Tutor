@@ -45,16 +45,12 @@ Learn any college course, online course, or bootcamp actively—with AI guidance
 - Generates a chapter index file for easy navigation
 - Makes large PDFs usable by the study skills
 
----
-
 ### Personalization (Set Once, Affects Everything)
 
 **[/personalization](skills/personalization/SKILL.md)** — Configure how you learn
 - Set your learning style: visual, auditory, reading/writing, or kinesthetic
 - Define your preferred pace, explanation depth, and goals
 - Every study skill reads these settings and adjusts automatically
-
----
 
 ### Study Skills (The Core Learning Loop)
 
@@ -88,8 +84,6 @@ Learn any college course, online course, or bootcamp actively—with AI guidance
 - Jump to a different section without losing where you are
 - Escape hatch when you go down a rabbit hole and need to reorient
 
----
-
 ### Search Skills (Find Anything)
 
 **[/find](skills/find/SKILL.md)** — Master search across all course content
@@ -103,8 +97,6 @@ Focused versions — same search logic, scoped to one folder:
 - **[/find-assignments](skills/find-assignments/SKILL.md)** — Searches `assignments/` only (requirements, submissions, grades, feedback)
 - **[/find-notes](skills/find-notes/SKILL.md)** — Searches `notes/` only; supports date search ("March", "last week", "2026-03")
 - **[/find-communication](skills/find-communication/SKILL.md)** — Searches `communication/` only (emails, office hour records, call logs)
-
----
 
 ### Communication Skills (Talk to Your Prof)
 
