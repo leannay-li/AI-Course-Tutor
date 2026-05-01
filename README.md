@@ -16,50 +16,142 @@ Learn any college course, online course, or bootcamp actively—with AI guidance
 
 ---
 
-## How to Start (3 Steps, 30 Minutes)
+## Quick Tour: What Each Skill Does
 
-**1. Import your course**
+### Setup Skills (Do This First)
+
+**[/add-ref](skills/add-ref/SKILL.md)** — Import course materials from any source
+- Fetches a URL and auto-downloads all linked resources it finds
+- Categorizes and archives files to the right directories automatically
+- Also accepts pasted text or screenshots — whatever format you have
+
+**[/update-course-info](skills/update-course-info/SKILL.md)** — Save your course's key details
+- Extracts professor name, exam dates, office hours, and deadlines from any source
+- Updates `COURSE_INFO.md` — your quick-reference card for the whole course
+- Works from a URL, pasted text, or a local file
+
+**[/rebuild-index](skills/rebuild-index/SKILL.md)** — Regenerate searchable navigation
+- Scans all directories and builds `INDEX.md` navigation files
+- Run this after any bulk import or file changes to keep things in sync
+- Can target a single directory or rebuild everything at once
+
+**[/extract-to-md](skills/extract-to-md/SKILL.md)** — Convert documents to Markdown
+- Turns web pages, PDFs, or any file into clean, readable Markdown
+- Never translates — keeps original language exactly as-is
+- Run this on PDFs before studying them so the AI can read them
+
+**[/chunk-pdf](skills/chunk-pdf/SKILL.md)** — Split large PDFs into chapters
+- Splits big textbooks or lecture PDFs into manageable chapter-sized files
+- Generates a chapter index file for easy navigation
+- Makes large PDFs usable by the study skills
+
+---
+
+### Personalization (Set Once, Affects Everything)
+
+**[/personalization](skills/personalization/SKILL.md)** — Configure how you learn
+- Set your learning style: visual, auditory, reading/writing, or kinesthetic
+- Define your preferred pace, explanation depth, and goals
+- Every study skill reads these settings and adjusts automatically
+
+---
+
+### Study Skills (The Core Learning Loop)
+
+**[/study](skills/study/SKILL.md)** — Start an interactive study session
+- Pick a topic from your materials; AI explains it in your preferred style
+- Covers any discipline: CS, math, humanities, business, law, and more
+- Launches the session that all the skills below live inside
+
+**[/study-quiz](skills/study-quiz/SKILL.md)** — Test what you just learned
+- Generates multiple choice or open-ended questions on the current concept
+- Gives immediate feedback with an explanation of why you got it right or wrong
+- The check after `/study` — proves you understood, not just read
+
+**[/study-example](skills/study-example/SKILL.md)** — See a concrete, runnable example
+- Creates a small focused example for the concept being studied
+- Works across disciplines: code for CS, calculations for math/physics, case scenarios for business
+- Hands-on anchor that makes abstract ideas tangible
+
+**[/study-source](skills/study-source/SKILL.md)** — Find where this concept lives in your materials
+- Points you to the page, chapter, or section in your textbooks or lecture notes
+- Useful when you want to read the original alongside the AI explanation
+- Works from the source files stored in your session's `tmp/sources/`
+
+**[/study-note](skills/study-note/SKILL.md)** — Save what you learned
+- Summarizes the current topic into a structured note
+- Saves to `notes/` organized by date and topic
+- Format adapts to your personalization settings
+
+**[/study-back](skills/study-back/SKILL.md)** — Return to the topic outline
+- Re-displays the full outline of the current study session
+- Jump to a different section without losing where you are
+- Escape hatch when you go down a rabbit hole and need to reorient
+
+---
+
+### Search Skills (Find Anything)
+
+**[/find](skills/find/SKILL.md)** — Master search across all course content
+- Searches by filename first, then extension, then full text — in layers
+- Covers textbooks, notes, assignments, emails, code — everything
+- Use this when you don't know which directory holds what you need
+
+Focused versions — same search logic, scoped to one folder:
+
+- **[/find-references](skills/find-references/SKILL.md)** — Searches `references/` only (textbooks, lectures, readings, slides)
+- **[/find-assignments](skills/find-assignments/SKILL.md)** — Searches `assignments/` only (requirements, submissions, grades, feedback)
+- **[/find-notes](skills/find-notes/SKILL.md)** — Searches `notes/` only; supports date search ("March", "last week", "2026-03")
+- **[/find-communication](skills/find-communication/SKILL.md)** — Searches `communication/` only (emails, office hour records, call logs)
+
+---
+
+### Communication Skills (Talk to Your Prof)
+
+**[/office-hour](skills/office-hour/SKILL.md)** — Prepare and record office hour visits
+- Builds a structured question script before you visit a professor or TA
+- Records what was discussed and any action items after the visit
+- Keeps a searchable history of all your office hour interactions
+
+**[/email](skills/email/SKILL.md)** — Draft and analyze course emails
+- Drafts emails to your professor, TA, or classmates
+- Can also analyze a received email and draft a reply
+- Saves all drafts and records to `communication/`
+
+**[/phone](skills/phone/SKILL.md)** — Prepare and log phone calls
+- Builds a call prep script before you phone your professor or TA
+- Records notes and key outcomes after the call ends
+- Keeps a searchable log of all phone interactions
+
+---
+
+## How to Start (4 Steps, 30 Minutes)
+
+**1. Import your course materials**
 ```
 /add-ref https://your-course-website.edu
 ```
+Fetches your course page and auto-downloads everything linked — syllabus, slides, assignments. Run it again anytime new materials are posted. Also accepts pasted text or a screenshot if you don't have a URL.
 
 **2. Save course details**
 ```
 /update-course-info
 ```
+Pulls out professor name, exam dates, office hours, and deadlines and saves them to a single quick-reference file. Give it the same URL, paste your syllabus, or point it at a local file.
 
-**3. Build searchable index**
+**3. Build your searchable index**
 ```
 /rebuild-index
 ```
+Scans everything you imported and generates navigation indexes across all directories. Re-run this any time you add new materials in bulk.
 
-Done. Your course is organized and ready to learn from.
+**4. Set how you learn (optional but recommended)**
+```
+/personalization
+```
+Tell the system your learning style, pace, and explanation depth. Every study skill adjusts automatically from this point on.
 
----
-
-## What You Can Do With It
-
-**Learn a topic**
-- Ask the AI to explain a concept in your style
-- Test yourself with quizzes
-- Get concrete examples
-- Save what you learned in your preferred format
-
-**Find anything**
-- Search across all your course materials
-- Find your own past notes
-- Locate specific assignments
-- Find professor feedback
-
-**Prepare & communicate**
-- Organize questions before office hours
-- Draft emails to your professor
-- Record what you discussed and action items
-
-**Personalize everything**
-- Set how you like to learn (once, at the start)
-- Every skill adapts to your preferences
-- Change anytime if needed
+Done. Your course is organized, indexed, and ready to learn from.
 
 ---
 
@@ -162,40 +254,6 @@ Done. Your course is organized and ready to learn from.
 **When to use this:** Course is over / You're likely taking related courses later / Want learning to compound
 
 **What to expect:** Reference materials for future courses. Next related course has faster setup. You're building a personal learning library.
-
----
-
-## All 20 Skills (Organized by Course Order)
-
-### Preprocessing (Getting materials ready)
-- `extract-to-md` — Web pages/PDFs → clean Markdown
-- `chunk-pdf` — Large textbooks → chapter-sized pieces
-- `personalization` — Set your learning preferences
-
-### Setup (Initialize your course)
-- `add-ref` — Download all course materials automatically
-- `update-course-info` — Store professor, exams, deadlines
-- `rebuild-index` — Generate searchable navigation
-
-### Learning (Core interaction)
-- `study` — Interactive learning on any topic
-- `study-quiz` — Test understanding
-- `study-example` — See concrete examples
-- `study-source` — Find source location in materials
-- `study-note` — Save learning in your preferred format
-- `study-back` — Navigate back during study
-
-### Communication (Before & after interactions)
-- `office-hour` — Prepare structured questions
-- `email` — Draft emails to prof/peers
-- `phone` — Record & organize conversation notes
-
-### Search (Find what you need)
-- `find` — Full-text search across everything
-- `find-assignments` — Quick search assignments
-- `find-notes` — Find your notes
-- `find-communication` — Find prof feedback
-- `find-references` — Find course materials
 
 ---
 
